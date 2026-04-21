@@ -77,19 +77,6 @@ The project generates multiple line graphs showing trends and comparisons.
 
 ---
 
-## 📁 Project File
-
-Main R script: 
-
----
-
-## 👩‍💻 Author
-
-* Your Name
-* UID: Your UID
-
----
-
 ## ⭐ Conclusion
 
 This project helps in understanding COVID-19 trends and provides insights through clear visualizations using R.
